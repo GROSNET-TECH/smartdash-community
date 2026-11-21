@@ -15,6 +15,11 @@ no account needed.
 </p>
 
 <p align="center">
+  Prefer a screen recording? <a href="https://www.youtube.com/watch?v=xzEXwkz0Glg">Watch the 3-minute walkthrough on YouTube</a>:<br>
+  from an empty app to a live gauge over MQTT, then a full dashboard with controls, sideways and in light mode.
+</p>
+
+<p align="center">
   <a href="https://apps.apple.com/app/smart-dash-iot-dashboards/id6752015373"><img alt="Download on the App Store" src="https://img.shields.io/badge/Download%20on%20the-App%20Store-000000?style=for-the-badge&logo=apple&logoColor=white"></a>
   &nbsp;&nbsp;
   <a href="https://play.google.com/store/apps/details?id=com.grosnettech.smartdash"><img alt="Get it on Google Play" src="https://img.shields.io/badge/Get%20it%20on-Google%20Play-000000?style=for-the-badge&logo=googleplay&logoColor=white"></a>
