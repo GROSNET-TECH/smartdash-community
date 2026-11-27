@@ -1,7 +1,7 @@
 # Smart Dash Community
 
-**Live dashboards for any device or API.** Smart Dash turns HTTP, WebSocket, SSE, Socket.IO, MQTT
-and Bluetooth Low Energy data into live dashboard widgets on your phone. No code, works offline,
+**Live dashboards for any device or API.** Smart Dash turns HTTP, WebSocket, SSE, Socket.IO, MQTT,
+TCP and Bluetooth Low Energy data into live dashboard widgets on your phone. No code, works offline,
 no account needed.
 
 <!-- GitHub resolves prefers-color-scheme from the reader's own GitHub theme, so
